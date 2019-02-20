@@ -1,16 +1,16 @@
 Welcome to the simple-iot-server wiki!
 
-# GET /list
+### GET /list
 To get devices list.
 
-# POST /device/:name
+### POST /device/:name
 To create new device.
 
-# PUT /device/:name
+### PUT /device/:name
 To update device state.
 
-# GET /device/:name
+### GET /device/:name
 To get device's state.
 
-# DELETE /device/:name
+### DELETE /device/:name
 To delete device.
